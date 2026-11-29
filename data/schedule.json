@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-11-28T20:12:31.031Z",
+  "checkedAt": "2026-11-29T07:36:44.881Z",
   "source": "https://api-docs.deepseek.com/quick_start/pricing.md",
   "peak": {
     "weekdays": [
@@ -89,8 +89,8 @@
   "fx": {
     "base": "USD",
     "quote": "KES",
-    "rate": 130.2086,
-    "asOf": "2026-11-28",
+    "rate": 130.0664,
+    "asOf": "2026-11-29",
     "source": "open.er-api.com"
   },
   "models": [
